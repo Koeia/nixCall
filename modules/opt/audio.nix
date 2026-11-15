@@ -46,7 +46,6 @@ in
 
     qpwgraph
     carla
-    bottles
   ];
 
   environment.variables = {
