@@ -11,6 +11,7 @@
     ledger-live-desktop
     libreoffice
     libsecret
+    obsidian
     p7zip
     package-version-server
     prismlauncher
