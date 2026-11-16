@@ -9,9 +9,9 @@
   networking.hostName = "nixDesk";
   hardware.amdgpu.initrd.enable = true;
   services.lact.enable = true;
-  
+
 	system.stateVersion = "26.05";
-	
+
 	services.openssh = {
 	  enable = true;
 	  openFirewall = false;
