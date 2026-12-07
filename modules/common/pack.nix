@@ -14,6 +14,7 @@
     obsidian
     p7zip
     package-version-server
+		pragtical
     prismlauncher
     proton-pass
     proton-pass-cli
