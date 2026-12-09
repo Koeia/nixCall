@@ -16,7 +16,7 @@
 	  enable = true;
 	  openFirewall = false;
 	  settings = {
-	    PasswordAuthentication = false;
+	    PasswordAuthentication = true;
 	    PermitRootLogin = "no";
 		 };
 	};
