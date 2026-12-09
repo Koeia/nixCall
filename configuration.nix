@@ -1,6 +1,5 @@
 {
   pkgs,
-  inputs,
   ...
 }:
 
@@ -20,6 +19,7 @@
     extraGroups = [
       "wheel"
       "networkmanager"
+      "wireshark"
     ];
     shell = pkgs.fish;
     packages = with pkgs; [
@@ -29,7 +29,10 @@
 
   programs.firefox.enable = true;
   programs.fish.enable = true;
-  programs.zsh.enable = true;
+  programs.wireshark = {
+    enable = true;
+    package = pkgs.wireshark;
+  };
 
   programs.gnupg.agent = {
     enable = true;

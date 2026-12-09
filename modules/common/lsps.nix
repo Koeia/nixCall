@@ -4,6 +4,7 @@
     clang
     clang-tools
     gcc
+    gdb
     llvmPackages_latest.clang
     lua-language-server
     nil
