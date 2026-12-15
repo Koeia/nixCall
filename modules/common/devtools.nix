@@ -2,7 +2,7 @@
 {
   environment.systemPackages = with pkgs; [
     android-tools
-		bootdev-cli
+    bootdev-cli
     btop
     (lib.lowPrio busybox)
     claude-code
@@ -12,8 +12,10 @@
     gnupg
     gzip
     k6
+    kdePackages.kate
     keepass
     keepassxc
+    kdePackages.konsole
     musl
     nmap
     pass
