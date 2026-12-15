@@ -40,6 +40,11 @@
     enableSSHSupport = true;
   };
 
+  programs.localsend = {
+    enable = true;
+    openFirewall = true;
+  };
+
   services.tailscale = {
     enable = true;
   };
