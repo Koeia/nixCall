@@ -84,6 +84,7 @@
               "hyprtoolkit"
               "yazi"
               "thunar"
+              "obsidian"
             ];
           };
         };
