@@ -7,7 +7,7 @@
     openFirewall = false; # only reachable over Tailscale
     settings = {
       capture = "kms";
-      output_name = 3;
+      output_name = 1;
     };
   };
 }
