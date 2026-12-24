@@ -8,7 +8,7 @@
     settings = {
       capture = "kms";
       encoder = "vaapi"; # Vulkan encode produces broken H.264 on this card
-      output_name = 1;
+      output_name = "DP-3";
     };
   };
 }
