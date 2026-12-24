@@ -24,7 +24,7 @@
 
     shellAliases = {
       pipshell = "nix-shell ~/nixCall";
-      update = "sudo nixos-rebuild switch --flake ~/nixCall";
+      update = "git -C ~/nixCall pull && sudo nixos-rebuild switch --flake ~/nixCall#$(hostname) &| tee ~/nixCall-rebuild.log";
       nix-fshell = "nix-shell --run fish";
     };
     functions = {
